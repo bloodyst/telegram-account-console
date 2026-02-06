@@ -1,0 +1,18 @@
+# runtime data
+sessions/
+config/settings.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# ide
+.idea/
+
+# build
+dist/
+build/
+*.spec
+out/
+*.log
