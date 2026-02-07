@@ -96,21 +96,15 @@ This file is generated and updated by the application itself and does not need t
 
 Main actions:
 1. [x] Add account
-2. [x] 
-3. [x] QR authorization
-4. [x] 
-5. [x] Start all accounts
-6. [x] 
-7. [x] Stop all accounts
-8. [x] 
-9. [x] Configure delays
+2. [x] QR authorization
+3. [x] Start all accounts
+4. [x] Stop all accounts
+5. [x] Configure delays
 
 Account context menu:
 1. [x] Start / Stop account
-2. [ ] 
-3. [x] Edit reply messages
-4. [ ] 
-5. [x] Remove account
+2. [x] Edit reply messages
+3. [x] Remove account
 
 ---
 
